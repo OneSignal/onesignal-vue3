@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.6.1](https://github.com/OneSignal/onesignal-vue3/compare/2.6.0...2.6.1) (2026-12-22)
+
+### Documentation
+
+* lead the OneSignal intro with email (DE-710) ([#90](https://github.com/OneSignal/onesignal-vue3/issues/90)) ([1e196ba](https://github.com/OneSignal/onesignal-vue3/commit/1e196ba7a7430ef2ef7be8f517fa8197e9221155))
+
 ## [2.6.0](https://github.com/OneSignal/onesignal-vue3/compare/2.5.4...2.6.0) (2026-12-02)
 
 ### Features
