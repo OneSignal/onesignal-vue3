@@ -19,7 +19,7 @@
 - 🏠 [Homepage](https://onesignal.com)
 - 🖤 [npm](https://www.npmjs.com/package/@onesignal/onesignal-vue3)
 
-OneSignal is the world's leader for Mobile Push Notifications, Web Push, and In-App Messaging. It is trusted by 2 million+ developers to send 12 billion Push Notifications per day.
+OneSignal is a customer engagement platform for email, push, SMS, and in-app messages. This package adds the OneSignal Web SDK to your Vue 3 app.
 
 You can find more information on OneSignal [here](https://onesignal.com/).
 
