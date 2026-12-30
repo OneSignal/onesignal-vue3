@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.6.2](https://github.com/OneSignal/onesignal-vue3/compare/2.6.1...2.6.2) (2026-12-30)
+
+### Build System
+
+* bump vite-plus to 1.12.0 and Bun to 1.5.0 ([#92](https://github.com/OneSignal/onesignal-vue3/issues/92)) ([f4177ee](https://github.com/OneSignal/onesignal-vue3/commit/f4177eed7de629d86b60f5db1bb6104f8b68049f))
+
 ## [2.6.1](https://github.com/OneSignal/onesignal-vue3/compare/2.6.0...2.6.1) (2026-12-22)
 
 ### Documentation
