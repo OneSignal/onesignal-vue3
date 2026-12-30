@@ -31,12 +31,12 @@
     "vue": "^3.2.0"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.5.1"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000"
   },
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.5.1",
-    "vite-plus": "1.5.1"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
+    "vite-plus": "1.12.0"
   },
   "files": [
     "dist"
@@ -48,5 +48,5 @@
     "push notification",
     "vue"
   ],
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
